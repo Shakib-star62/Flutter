@@ -1,0 +1,43 @@
+name: products_store
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"  # Updated for Flutter 3.38.4 compatibility
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Required for your 5 files:
+  image_picker: ^1.1.1    # For AMC, MPL, Grocery (photo/video upload)
+  video_player: ^2.8.4    # For MPL, AMC (video playback)
+  intl: ^0.20.2           # For date formatting (used in AMC, MPL, Agents)
+  pdf: ^3.10.8
+  printing: ^5.12.0
+  
+  # Optional/UI:
+  cupertino_icons: ^1.0.8
+  
+  # Additional useful packages (consider adding):
+  # provider: ^6.1.2      # For state management (recommended for cart)
+  # http: ^1.2.2          # For API calls if needed
+  # shared_preferences: ^2.2.2 # For local storage
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Add these assets folders if you want to use local images:
+  # assets:
+    # - assets/images/  # Create this folder for local images
+    # - assets/icons/   # Create this folder for icons
+
+  # For Android & iOS permissions (required for image_picker & video_player):
+  # These permissions are automatically added by the packages
